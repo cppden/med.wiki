@@ -13,6 +13,9 @@ Due to the fact that the library is based on templates any real protocol defined
 The user of the library needs only to define the structure of the messages consisting particular protocol. All the checks for presence of mandatory and conditional fields and their validation will be performed automatically during decoding and even during encoding by the generated code. When message fails to decode it's still possible to print a part of it which is useful for diagnostic purposes.
 
 The library is split in 3 layers:
+
 1. The representation layer to describe a message from the collection of building blocks, their presence and inter-dependencies if any.
+
 2. The structural layer to provide internal means to traverse constructed protocol, messages and fields.
+
 3. The physical layer to encode or decode the underlying primitives.
